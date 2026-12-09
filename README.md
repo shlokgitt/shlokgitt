@@ -6,7 +6,7 @@ B.Tech CSE student • Learning full-stack development and DSA • Building thin
 
 <p align="center">
   <a href="https://transit-assistant-ne4f.vercel.app/">
-    <img src="https://img.shields.io/badge/Live%20Project-Route%20Resilience-2ea44f?style=flat-square" alt="Transit-Assistant"/>
+    <img src="https://img.shields.io/badge/Live%20Project-Transit%20Route-2ea44f?style=flat-square" alt="Transit Route"/>
   </a>
 </p>
 
@@ -68,6 +68,15 @@ B.Tech CSE student • Learning full-stack development and DSA • Building thin
 ### 📊 GitHub Stats
 
 <p align="center">
+  <a href="https://github.com/issues?q=is%3Apr+is%3Aopen+author%3Ashlokgitt">
+    <img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Aopen%20author%3Ashlokgitt&label=Open%20PRs&style=flat-square" alt="Open pull requests"/>
+  </a>
+  <a href="https://github.com/issues?q=is%3Aissue+is%3Aopen+author%3Ashlokgitt">
+    <img src="https://img.shields.io/github/issues-search?query=is%3Aissue%20is%3Aopen%20author%3Ashlokgitt&label=Open%20issues&style=flat-square" alt="Open issues"/>
+  </a>
+</p>
+
+<p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=shlokgitt&show_icons=true&theme=default&hide_border=true&count_private=true"/>
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=shlokgitt&hide_border=true"/>
 </p>
@@ -78,4 +87,4 @@ B.Tech CSE student • Learning full-stack development and DSA • Building thin
 
 ---
 
-<p align="center">📍 India &nbsp;•&nbsp; <a href="https://route-resilience-frontend-app.vercel.app/">route-resilience-frontend-app.vercel.app</a></p>
+<p align="center">📍 India &nbsp;•&nbsp; <a href="https://transit-assistant-ne4f.vercel.app/">Transit Route</a></p>
